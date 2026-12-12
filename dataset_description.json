@@ -1,0 +1,35 @@
+{
+  "Name": "Selective Visual Attention Decoding Dataset KU Leuven",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Yuanyuan Yao",
+    "Wout De Swaef",
+    "Simon Geirnaert",
+    "Alexander Bertrand"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/15665101",
+      "DOI": "10.5281/zenodo.15665101",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite \"Selective Visual Attention Decoding Dataset KU Leuven\" (https://doi.org/10.5281/zenodo.15665101) and Yao et al. (2025, IEEE Journal of Biomedical and Health Informatics, https://doi.org/10.1109/JBHI.2025.3580261).",
+  "BIDSVersion": "1.10.0",
+  "GeneratedBy": [
+    {
+      "Name": "NEMAR BIDS curation",
+      "Description": "Neural-only open BIDS conversion from Zenodo 15665101 (CC-BY-4.0); third-party stimulus videos and derived video features omitted prior to public release."
+    }
+  ],
+  "EthicsApprovals": [
+    "The study is approved by the KU Leuven Social and Societal Ethics Committee, and all participants provided written informed consent before the experiment."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.5281/zenodo.15665101",
+    "https://zenodo.org/records/15665101",
+    "https://doi.org/10.1109/JBHI.2025.3580261"
+  ],
+  "Version": "1.0.0"
+}

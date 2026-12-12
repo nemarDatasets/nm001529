@@ -1,0 +1,2 @@
+onset	duration	trial_type	stim_file	stim_onset_s	stim_id	stim_note
+0	94.9995	superimposed	n/a	122	08_Magic_2+15_Dance_5	superimposed video segment (from 122 s to video end, 2 s fade-in excluded); attended 15_Dance_5, unattended 08_Magic_2 (see stimuli/stimuli.tsv and upstream download_video.py)
