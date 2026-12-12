@@ -1,0 +1,111 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yuanyuan Yao": {
+      "orcid": "0000-0002-4307-8137",
+      "affiliations": [
+        {
+          "name": "KU Leuven",
+          "identifier": "https://ror.org/05f950310",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Wout De Swaef": {
+      "orcid": "0009-0001-5052-4000",
+      "affiliations": [
+        {
+          "name": "KU Leuven, Department of Electrical Engineering (ESAT), STADIUS Center for Dynamical Systems, Signal Processing and Data Analytics, Leuven, Belgium"
+        }
+      ]
+    },
+    "Simon Geirnaert": {
+      "orcid": "0000-0002-4120-4232",
+      "affiliations": [
+        {
+          "name": "KU Leuven",
+          "identifier": "https://ror.org/05f950310",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Alexander Bertrand": {
+      "orcid": "0000-0002-4827-8568",
+      "affiliations": [
+        {
+          "name": "KU Leuven",
+          "identifier": "https://ror.org/05f950310",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.15665101",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1109/JBHI.2025.3580261",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001529",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001529",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Selective Visual Attention Decoding Dataset KU Leuven",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "39.73 GB (1065 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".json",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 19 healthy young adults performing a selective visual attention task with single and superimposed naturalistic videos. Participants viewed single-object videos and superimposed video pairs while attending to one target video. The dataset supports research on EEG-based decoding of selective visual attention.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 2048 Hz using 64 scalp channels and 4 EOG channels. Each participant completed 28 runs: 14 single-object runs of 120 s and 14 superimposed dual-video runs during which they attended a designated target video.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "selective visual attention"
+    },
+    {
+      "term": "attention decoding"
+    },
+    {
+      "term": "superimposed videos"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    }
+  ],
+  "source_hash": "29f3d7e10db0ee44ea11a77c8a6aabe74ca639368dca9f18d4f2e89c0bcee81d"
+}
