@@ -1,0 +1,80 @@
+{
+  "stim_id": {
+    "Description": "Stimulus identifier (unique in this dataset)."
+  },
+  "stim_file": {
+    "Description": "Path relative to stimuli/, as used in the stim_file column of every events.tsv; n/a when the presented file is not available."
+  },
+  "stim_type": {
+    "Description": "How the file relates to what participants saw.",
+    "Levels": {
+      "presented-file": "the file distributed with the dataset (or by its authors) as the stimulus",
+      "recut-from-source": "cut by us from a public source copy at the cut points in source_in_s/source_out_s",
+      "rebuilt": "rebuilt by us from a source copy following an edit list",
+      "reconstruction": "re-rendered by us from the underlying data (not the presented rendering)",
+      "proxy": "a different clip of the same condition (the presented clip is not public)",
+      "candidate-unmapped": "a clip of the stimulus set whose trial mapping is unknown",
+      "missing": "not available; kept as a row so every presented stimulus is listed"
+    }
+  },
+  "source_title": {
+    "Description": "Title of the source work or upload."
+  },
+  "source_url": {
+    "Description": "Where the source copy came from (upload, archive item, deposit)."
+  },
+  "source_id": {
+    "Description": "Identifier of the source (YouTube id, archive.org item, DOI, clip name)."
+  },
+  "rights": {
+    "Description": "Rights note for this file."
+  },
+  "sha256": {
+    "Description": "SHA-256 of stimuli/<stim_file>."
+  },
+  "duration_s": {
+    "Description": "Container duration (ffmpeg header).",
+    "Units": "s"
+  },
+  "fps": {
+    "Description": "Video frame rate (ffmpeg header).",
+    "Units": "Hz"
+  },
+  "width": {
+    "Description": "Frame width.",
+    "Units": "pixel"
+  },
+  "height": {
+    "Description": "Frame height.",
+    "Units": "pixel"
+  },
+  "n_frames": {
+    "Description": "Number of video packets of the first video stream (ffmpeg stream copy, no decoding)."
+  },
+  "audio": {
+    "Description": "yes if the file has an audio stream."
+  },
+  "source_in_s": {
+    "Description": "Cut start in the source copy (n/a: whole file).",
+    "Units": "s"
+  },
+  "source_out_s": {
+    "Description": "Cut end in the source copy (n/a: whole file).",
+    "Units": "s"
+  },
+  "verification": {
+    "Description": "How identity and timing were checked."
+  },
+  "confidence": {
+    "Description": "Confidence that this file is what participants saw, at this timing.",
+    "Levels": {
+      "verified": "identity and timing checked against data of this dataset",
+      "likely": "two independent anchors agree, or identity verified and timing assumed",
+      "guess": "plausible scene/timing, a single weak anchor",
+      "unknown": "not checked / mapping unknown"
+    }
+  },
+  "note": {
+    "Description": "Free text."
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "trial_type": {
+    "Description": "Experimental trial phase ('single' for 0-120 s single-object presentation runs; 'superimposed' for 122 s-to-end superimposed dual-video selective-attention runs).",
+    "Levels": {
+      "single": "Single-object video presentation (0-120 s of source stimulus clip).",
+      "superimposed": "Superimposed presentation of two video clips (from 122 s of source clips to video end, after excluding the 2 s fade-in) while attending one target video."
+    }
+  },
+  "stim_file": {
+    "Description": "Relative stimulus path if distributed in stimuli/, or n/a when external third-party video clips are omitted (see stimuli/stimuli.tsv)."
+  },
+  "stim_onset_s": {
+    "Description": "Offset in seconds within the source stimulus clip corresponding to the start of this EEG recording segment (0 s for single-object runs; 122 s for superimposed pair runs).",
+    "Units": "s"
+  },
+  "stim_id": {
+    "Description": "Stimulus clip identifier(s) matching stimuli/stimuli.tsv ('<clipA>+<clipB>' for superimposed pair runs)."
+  },
+  "stim_note": {
+    "Description": "Attended vs. unattended stimulus clip identifiers and provenance notes."
+  }
+}
