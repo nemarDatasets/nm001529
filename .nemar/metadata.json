@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Selective Visual Attention Decoding Dataset KU Leuven",
-  "description": "EEG recordings from 19 healthy young adults performing a selective visual attention task with natural videos, collected at KU Leuven. Each participant completed 28 runs: 14 single-video presentations and 14 superimposed dual-video trials in which they attended to one target video. The dataset supports research on EEG-based decoding of selective visual attention.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 2048 Hz from 64 scalp channels plus 4 EOG channels. Each participant completed 14 single-object runs of 120 s each and 14 superimposed dual-video runs, during which they attended to a designated target video. The data are stored in BIDS with BrainVision format.",
+  "description": "EEG recordings from 19 healthy young adults performing a selective visual attention task with single and superimposed naturalistic videos. Participants viewed single-object videos and superimposed pairs of videos while attending to one target video. The dataset supports research on EEG-based decoding of selective visual attention and is provided in BIDS format.",
+  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 2048 Hz from 64 scalp channels plus 4 EOG channels. Each participant completed 28 runs: 14 single-object runs of 120 s each and 14 superimposed dual-video runs in which a cued target video was attended.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
