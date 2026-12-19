@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Selective Visual Attention Decoding Dataset KU Leuven",
-  "description": "EEG recordings from 19 healthy young adults performing a selective visual attention task with single and superimposed naturalistic videos. Participants viewed single-object videos and superimposed pairs of videos while attending to one target video. The dataset supports research on EEG-based decoding of selective visual attention and is provided in BIDS format.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo system at 2048 Hz from 64 scalp channels plus 4 EOG channels. Each participant completed 28 runs: 14 single-object runs of 120 s each and 14 superimposed dual-video runs in which a cued target video was attended.",
+  "description": "EEG recordings from 19 healthy young adults performing a selective visual attention task with single-object and superimposed video stimuli. Data were acquired with a 64-channel BioSemi ActiveTwo system plus 4 EOG channels, and each participant completed 28 runs (14 single-object, 14 superimposed pair runs). The dataset supports research on EEG-based decoding of selective visual attention. This is a BIDS conversion of the original Zenodo deposit.",
+  "methods_description": "EEG was recorded at 2048 Hz with a BioSemi ActiveTwo system (64 EEG channels and 4 EOG channels, CMS/DRL reference). Participants viewed 120 s single-object video clips and superimposed dual-video segments while selectively attending a target video. The data comprise 532 continuous runs, 28 per participant.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -60,14 +60,17 @@
       "term": "superimposed videos"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "electrooculography"
     },
     {
       "term": "Attention",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -107,7 +110,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "29f3d7e10db0ee44ea11a77c8a6aabe74ca639368dca9f18d4f2e89c0bcee81d"
+  "source_hash": "4c30dd3f260f1eacabf906cf31d9e1725d92cdc6cf548b7019e5b9820cef2b0b"
 }
